@@ -1,0 +1,93 @@
+/* Reset básico e tipografia */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex; /* Correção de sintaxe */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* min-height evita corte de tela em celulares */
+    margin: 0;
+    background-color: #E5E5E5; /* Cinza claro industrial de fundo */
+}
+
+/* Estrutura principal do buscador */
+.container {
+    text-align: center;
+    background-color: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    width: 90%;
+    max-width: 600px;
+    /* A barra superior amarela traz a identidade forte da Raven */
+    border-top: 5px solid #FFCC00; 
+    border-bottom: 2px solid #333333;
+}
+
+h1 {
+    color: #1A1A1A; /* Cinza quase preto */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    color: #4A4A4A;
+    font-size: 1.1em;
+}
+
+/* Botões chamativos padrão Raven */
+button {
+    background-color: #FFCC00; /* Amarelo clássico Raven */
+    color: #1A1A1A; /* Texto escuro garante legibilidade */
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #E6B800; /* Amarelo levemente mais escuro */
+    transform: scale(1.02);
+}
+
+/* Lista de ferramentas / resultados */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul li {
+    background-color: #F8F8F8;
+    color: #333333;
+    padding: 12px;
+    margin: 8px 0;
+    border-left: 4px solid #FFCC00; /* Detalhe lateral no card de resultado */
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-weight: 500;
+}
+
+/* Estilo para os campos de entrada (Inputs) */
+input[type="text"] {
+    padding: 12px;
+    width: 80%;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #CCCCCC;
+    border-radius: 4px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao clicar no input (Foco) */
+input[type="text"]:focus {
+    border-color: #FFCC00;
+    box-shadow: 0 0 5px rgba(255, 204, 0, 0.5);
+}

@@ -1,0 +1,23 @@
+<main>
+            <section>
+                <h2>Ferramentas Encontradas!</h2>
+                <p><strong>Modelo:</strong> Gol</p>
+                <p><strong><em>Marca:<em></strong> <abbr title="Volkswagen">VW</abbr></p>
+            </section>
+            <!--Coleta de dados do veículo-->
+            <section>
+                <h2>Anexe o documento do veículo(opcional):</h2>
+                <form>
+                    <input type="file" id="6" name="Documento"><br>
+                    <button type="submit">Enviar</button><br>
+                </form>
+            </section>
+            <section>
+                <h2>Selecione a ferramenta desejada:</h2>
+                <form>
+                    <select name="Ferramentas" id="7">
+                        <option value="id">Sincronismo do Motor</option>
+                        <option value="type">Extrator e Instalador da Roda Fônica</option>
+                    </select>
+                </form>
+            </section>

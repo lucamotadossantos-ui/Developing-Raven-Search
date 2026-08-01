@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Buscador de Ferramentas de Sincronismo para veículos">
+    <meta name="author" content="Lucas Mota dos Santos">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Buscador de Ferramentas Raven</title>
+    
+    <!-- Link para o arquivo CSS refatorado -->
+    <link rel="stylesheet" href="stylish.css">
+</head>
+<body>
+
+    <!-- A container agora engloba toda a interface para que o Flexbox do body centralize tudo como um único "cartão" -->
+    <div class="container">
+        
+        <header>
+            <!-- A logo da Raven fica melhor posicionada no topo do sistema -->
+            <img src="./assets/raven.png" alt="Raven Ferramentas Especiais" style="max-width: 150px; margin-bottom: 15px;">
+            <h1 id="Buscador">Buscador de Sincronismo</h1>
+            <p>Digite o modelo do veículo e a motorização para encontrar o kit correto.</p>
+            <p style="font-size: 0.9em; color: #666;">Exemplo: Gol / EA111 1.0 16V</p>
+        </header>
+
+        <main>
+            <!-- Inputs simplificados e com placeholders de acordo com o novo script -->
+            <input type="text" placeholder="Modelo (Ex: Gol, Up, T-Cross...)" id="Inputmodelo" name="Modelo"><br>
+            <input type="text" placeholder="Motor (Ex: EA211 1.0 12V...)" id="Inputmotorizacao" name="Motorizacao"><br>
+            
+            <!-- Botão que aciona a função de busca -->
+            <button onclick="vehicledata()">Buscar Ferramenta</button>
+            
+            <!-- Espaço reservado caso queira injetar os resultados no HTML futuramente (em vez de usar alert) -->
+            <ul id="listaVeiculos"></ul>
+        </main>
+
+        <footer style="margin-top: 30px; font-size: 0.85em; color: #777;">
+            <p>© 2026 Buscador de Ferramentas. Todos os direitos reservados.</p> 
+            <p>Dúvidas técnicas? Acesse nosso site oficial: <br>
+                <a target="_blank" href="https://www.ravenferramentas.com.br/" style="color: #D4A000; text-decoration: none; font-weight: bold;">Raven Ferramentas</a>
+            </p>
+        </footer>
+        
+    </div>
+
+    <!-- O script sempre deve ser a última linha antes de fechar o body para não atrasar o carregamento visual -->
+    <script src="script.js"></script>
+</body>
+</html>
